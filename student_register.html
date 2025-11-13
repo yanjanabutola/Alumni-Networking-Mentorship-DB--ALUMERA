@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Registration</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <div class="container">
+    <h1>Student Register</h1>
+    <input type="text" placeholder="Name">
+    <input type="tel" placeholder="Phone Number">
+    <input type="email" placeholder="Email ID">
+    <input type="text" placeholder="Year">
+    <input type="text" placeholder="Department">
+    <input type="text" placeholder="Specialization">
+    <input type="text" placeholder="Skills">
+    <input type="text" placeholder="Student ID">
+    <input type="text" placeholder="University Roll No.">
+    <input type="password" id="password" placeholder="Password" oninput="checkStrength(this.value)">
+    <p id="strength"></p>
+    <button onclick="registerSuccess('student_login.html')">Register</button>
+    <button class="back-btn" onclick="location.href='student_login.html'">⬅ Back</button>
+  </div>
+</body>
+</html>
+
